@@ -12,7 +12,7 @@ against `internal/config/config.go` and `.env.example`.
 ## How it was tested
 
 <!-- The tests you added, and anything you ran by hand. -->
-<!-- Example: `go test ./internal/mcp` -->
+<!-- Example: `go test ./internal/refresher` -->
 
 <!-- Example:
 - `make check` passes (`gofmt`, `go vet`, unit tests).
