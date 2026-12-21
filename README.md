@@ -1387,7 +1387,9 @@ zkvote.ts is stale; regenerate it and commit the result
 ```
 
 It exits non-zero when anything differs, so a CI job can fail politely with
-a reason instead of failing deep inside a call.
+a reason instead of failing deep inside a call. When the committed client
+carries a Zod schemas section, `check-client` detects it and asks for the
+Zod-enabled output, so the schema-carrying flavour is compared like for like.
 
 ### Packages
 
